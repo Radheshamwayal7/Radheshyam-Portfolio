@@ -6,10 +6,13 @@ import {
 } from "react-icons/si";
 
 import { FaCode, FaJava } from "react-icons/fa";
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, Download } from "lucide-react";
 
 import "../styles/Hero.css";
 import "./Hero.css";
+
+const RESUME_LINK =
+  "https://drive.google.com/file/d/1fbSmpQymhQc9jFoKTSFZws82DkoYd89i/view?usp=drive_link";
 
 function Hero() {
   return (
@@ -39,18 +42,30 @@ function Hero() {
         {/* ACTION BUTTONS */}
         <div className="hero-buttons">
 
+          {/* DESKTOP AND MOBILE */}
           <a href="#projects" className="primary-btn">
             View My Work
             <ArrowUpRight size={18} />
           </a>
 
+          {/* DESKTOP ONLY */}
           <a href="#contact" className="secondary-btn">
             Contact Me
             <ArrowUpRight size={18} />
           </a>
 
-        </div>
+          {/* MOBILE ONLY */}
+          <a
+            href={RESUME_LINK}
+            className="mobile-hero-resume"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <Download size={16} />
+            Resume
+          </a>
 
+        </div>
       </div>
 
       {/* RIGHT VISUAL */}
