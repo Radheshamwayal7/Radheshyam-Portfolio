@@ -1,410 +1,482 @@
+
 /* =========================================
    ABOUT SECTION
 ========================================= */
 
 .about-section {
   position: relative;
-
-  padding: 120px 7vw 130px;
-
+  padding: 105px 7% 115px;
   background:
     radial-gradient(
-      circle at 15% 45%,
-      rgba(255, 100, 0, 0.055),
-      transparent 30%
+      circle at 10% 40%,
+      rgba(255, 100, 0, 0.045),
+      transparent 32%
     ),
     #080808;
-
   overflow: hidden;
 }
-
-
-/* =========================================
-   CONTAINER
-========================================= */
 
 .about-container {
   width: 100%;
   max-width: 1180px;
-
   margin: 0 auto;
 }
-
 
 /* =========================================
    HEADER
 ========================================= */
 
 .about-header {
-  max-width: 720px;
-
-  margin-bottom: 65px;
+  max-width: 700px;
+  margin-bottom: 48px;
 }
 
 .section-tag {
   display: inline-block;
-
-  margin-bottom: 18px;
-
+  margin-bottom: 17px;
   color: #ff7412;
-
   font-size: 11px;
   font-weight: 700;
-
   letter-spacing: 2px;
 }
 
 .about-header h2 {
-  margin: 0;
-
-  font-size: clamp(38px, 4.5vw, 58px);
-
-  line-height: 1.08;
-
-  letter-spacing: -2.5px;
-
   color: #f5f5f5;
+  font-size: clamp(34px, 4vw, 52px);
+  line-height: 1.12;
+  letter-spacing: -2px;
 }
 
 .about-header h2 span {
-  color: #ff7010;
+  color: #ff7412;
 }
 
 .about-header > p {
-  max-width: 650px;
-
-  margin-top: 22px;
-
-  color: #8e8e8e;
-
-  font-size: 15px;
+  margin-top: 17px;
+  max-width: 620px;
+  color: #929292;
+  font-size: 14px;
   line-height: 1.8;
 }
 
-
 /* =========================================
-   MAIN GRID
+   PROFILE LAYOUT
 ========================================= */
 
-.about-grid {
+.about-profile {
   display: grid;
-
-  grid-template-columns: 1.1fr 0.9fr;
-
-  gap: 70px;
-
+  grid-template-columns: minmax(280px, 0.78fr) minmax(0, 1.22fr);
   align-items: start;
+  gap: clamp(35px, 5vw, 65px);
 }
 
-
 /* =========================================
-   STORY
+   PROFILE PHOTO
 ========================================= */
 
-.about-story {
-  display: flex;
+.about-photo-card {
+  position: relative;
+  width: 100%;
+  max-width: 400px;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: #17120e;
+  box-shadow: 0 20px 55px rgba(0, 0, 0, 0.35);
+}
 
+.about-photo {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 38%;
+  transition: transform 0.5s ease;
+}
+
+.about-photo-card:hover .about-photo {
+  transform: scale(1.035);
+}
+
+.about-photo-caption {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
   flex-direction: column;
-
-  gap: 18px;
+  gap: 5px;
+  padding: 35px 20px 20px;
+  background: linear-gradient(
+    to top,
+    rgba(0, 0, 0, 0.88),
+    transparent
+  );
 }
 
+.about-photo-name {
+  color: #fff;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.about-photo-role {
+  color: #ccc;
+  font-size: 11px;
+}
 
 /* =========================================
-   STORY CARD
+   INTRODUCTION
 ========================================= */
 
-.story-card {
+.about-content {
+  min-width: 0;
+}
+
+.about-greeting {
+  display: inline-block;
+  margin-bottom: 12px;
+  color: #ff8a35;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+}
+
+.about-content > h3 {
+  color: #f5f5f5;
+  font-size: clamp(25px, 3vw, 35px);
+  line-height: 1.25;
+  letter-spacing: -1px;
+  margin-bottom: 21px;
+}
+
+.about-content > h3 span {
+  color: #ff8a35;
+}
+
+.about-content > p {
+  color: #a0a0a0;
+  font-size: 13px;
+  line-height: 1.9;
+  margin-bottom: 15px;
+}
+
+/* =========================================
+   EDUCATION AND TRAINING
+========================================= */
+
+.about-info-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 27px;
+}
+
+.about-info-card {
+  min-width: 0;
   display: flex;
-
-  gap: 20px;
-
-  padding: 25px;
-
-  background: rgba(18, 18, 18, 0.72);
-
-  border: 1px solid rgba(255, 255, 255, 0.08);
-
-  border-radius: 18px;
-
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
-
-  transition:
-    transform 0.3s ease,
-    border-color 0.3s ease,
-    background 0.3s ease;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 17px 14px;
+  background: rgba(255, 255, 255, 0.035);
+  border: 1px solid rgba(255, 255, 255, 0.085);
+  border-radius: 13px;
+  transition: border-color 0.3s ease,
+              transform 0.3s ease;
 }
 
-.story-card:hover {
-  transform: translateY(-4px);
-
-  border-color: rgba(255, 112, 16, 0.3);
-
-  background: rgba(22, 22, 22, 0.85);
+.about-info-card:hover {
+  border-color: rgba(255, 138, 53, 0.4);
+  transform: translateY(-3px);
 }
 
-
-/* =========================================
-   STORY ICON
-========================================= */
-
-.story-icon {
-  width: 44px;
-  height: 44px;
-
-  min-width: 44px;
-
+.about-info-icon {
+  width: 39px;
+  height: 39px;
+  min-width: 39px;
   display: flex;
   align-items: center;
   justify-content: center;
-
-  color: #ff7412;
-
-  background: rgba(255, 112, 16, 0.08);
-
-  border: 1px solid rgba(255, 112, 16, 0.18);
-
-  border-radius: 12px;
+  color: #ff8a35;
+  background: rgba(255, 138, 53, 0.09);
+  border: 1px solid rgba(255, 138, 53, 0.18);
+  border-radius: 10px;
 }
 
-
-/* =========================================
-   STORY TEXT
-========================================= */
-
-.story-card h3 {
-  margin: 2px 0 9px;
-
-  color: #f2f2f2;
-
-  font-size: 17px;
-  font-weight: 650;
+.about-info-card > div:last-child {
+  min-width: 0;
 }
 
-.story-card p {
+.about-info-card span {
+  display: block;
   color: #858585;
-
-  font-size: 13px;
-
-  line-height: 1.8;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  margin-bottom: 7px;
 }
 
+.about-info-card h4 {
+  color: #eee;
+  font-size: 13px;
+  line-height: 1.5;
+  margin-bottom: 5px;
+}
+
+.about-info-card p {
+  color: #999;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.about-info-card small {
+  display: block;
+  margin-top: 5px;
+  color: #707070;
+  font-size: 10px;
+  line-height: 1.5;
+}
 
 /* =========================================
    PROJECT LINK
 ========================================= */
 
 .about-link {
-  width: fit-content;
-
   display: inline-flex;
   align-items: center;
-
   gap: 7px;
-
-  margin-top: 10px;
-
-  color: #ff7412;
-
+  margin-top: 25px;
+  color: #ff8a35;
   font-size: 13px;
-  font-weight: 600;
-
-  transition: 0.25s ease;
+  font-weight: 650;
+  transition: gap 0.25s ease;
 }
 
 .about-link:hover {
-  gap: 11px;
-
-  color: #ff8b3d;
+  gap: 12px;
+  color: #ffa45e;
 }
-
-
-/* =========================================
-   HIGHLIGHTS
-========================================= */
-
-.about-highlights {
-  display: flex;
-
-  flex-direction: column;
-
-  gap: 15px;
-}
-
-
-/* =========================================
-   HIGHLIGHT CARD
-========================================= */
-
-.highlight-card {
-  display: flex;
-
-  gap: 18px;
-
-  padding: 22px;
-
-  background:
-    linear-gradient(
-      145deg,
-      rgba(24, 24, 24, 0.92),
-      rgba(13, 13, 13, 0.88)
-    );
-
-  border: 1px solid rgba(255, 255, 255, 0.08);
-
-  border-radius: 18px;
-
-  transition:
-    transform 0.3s ease,
-    border-color 0.3s ease;
-}
-
-.highlight-card:hover {
-  transform: translateX(4px);
-
-  border-color: rgba(255, 112, 16, 0.28);
-}
-
-
-/* =========================================
-   HIGHLIGHT ICON
-========================================= */
-
-.highlight-icon {
-  width: 46px;
-  height: 46px;
-
-  min-width: 46px;
-
-  display: flex;
-  align-items: center;
-  justify-content: center;
-
-  color: #ff7412;
-
-  background: rgba(255, 112, 16, 0.08);
-
-  border: 1px solid rgba(255, 112, 16, 0.16);
-
-  border-radius: 13px;
-}
-
-
-/* =========================================
-   HIGHLIGHT TEXT
-========================================= */
-
-.highlight-card span {
-  display: block;
-
-  margin-bottom: 6px;
-
-  color: #777;
-
-  font-size: 9px;
-  font-weight: 700;
-
-  letter-spacing: 1.5px;
-}
-
-.highlight-card h3 {
-  margin: 0;
-
-  color: #e8e8e8;
-
-  font-size: 15px;
-  font-weight: 600;
-
-  line-height: 1.4;
-}
-
-.highlight-card p {
-  margin-top: 6px;
-
-  color: #858585;
-
-  font-size: 12px;
-
-  line-height: 1.6;
-}
-
-.highlight-card small {
-  display: block;
-
-  margin-top: 3px;
-
-  color: #666;
-
-  font-size: 10px;
-
-  line-height: 1.5;
-}
-
 
 /* =========================================
    TABLET
 ========================================= */
 
 @media (max-width: 900px) {
-
   .about-section {
-    padding: 100px 6vw;
+    padding: 85px 6%;
   }
 
-  .about-grid {
+  .about-profile {
+    grid-template-columns: minmax(240px, 0.8fr) minmax(0, 1.2fr);
+    gap: 28px;
+  }
+
+  .about-info-grid {
     grid-template-columns: 1fr;
-
-    gap: 35px;
-  }
-
-  .about-header {
-    margin-bottom: 45px;
   }
 }
-
 
 /* =========================================
    MOBILE
 ========================================= */
 
-@media (max-width: 600px) {
-
+@media (max-width: 650px) {
   .about-section {
-    padding: 80px 24px 90px;
+    padding: 75px 5%;
   }
 
-  .about-header h2 {
-    font-size: 38px;
-
-    letter-spacing: -1.8px;
+  .about-header {
+    margin-bottom: 32px;
   }
 
-  .about-header > p {
-    font-size: 14px;
+  .about-profile {
+    grid-template-columns: 1fr;
+    gap: 30px;
   }
 
-  .story-card {
-    padding: 20px;
-
-    gap: 15px;
+  .about-photo-card {
+    max-width: 340px;
+    margin: 0 auto;
+    aspect-ratio: 4 / 4.5;
   }
 
-  .story-card h3 {
-    font-size: 16px;
+  .about-content > h3 {
+    font-size: 27px;
   }
 
-  .story-card p {
-    font-size: 12px;
+  .about-info-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .about-photo,
+  .about-info-card,
+  .about-link {
+    transition: none;
+  }
+}
+
+/* =========================================
+   COMPACT ABOUT SECTION
+========================================= */
+
+.about-section {
+  padding: 75px 7% 80px;
+}
+
+.about-header {
+  margin-bottom: 32px;
+}
+
+.about-header h2 {
+  font-size: clamp(32px, 3.5vw, 46px);
+}
+
+.about-header > p {
+  margin-top: 12px;
+  font-size: 13px;
+}
+
+.about-profile {
+  gap: 40px;
+  align-items: center;
+}
+
+.about-photo-card {
+  max-width: 350px;
+}
+
+.about-content > h3 {
+  font-size: clamp(23px, 2.5vw, 30px);
+  margin-bottom: 14px;
+}
+
+.about-content > p {
+  font-size: 12px;
+  line-height: 1.75;
+  margin-bottom: 11px;
+}
+
+.about-info-grid {
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.about-info-card {
+  padding: 13px 12px;
+  gap: 10px;
+}
+
+.about-link {
+  margin-top: 18px;
+}
+
+/* TABLET */
+@media (max-width: 900px) {
+  .about-section {
+    padding: 65px 6%;
   }
 
-  .highlight-card {
-    padding: 19px;
+  .about-profile {
+    gap: 25px;
+  }
+}
 
-    gap: 14px;
+/* MOBILE */
+@media (max-width: 650px) {
+  .about-section {
+    padding: 55px 5% 65px;
   }
 
-  .highlight-card h3 {
-    font-size: 14px;
+  .about-header {
+    margin-bottom: 25px;
+  }
+
+  .about-profile {
+    gap: 24px;
+  }
+
+  .about-photo-card {
+    max-width: 300px;
+  }
+}
+/* =========================================
+   MORE COMPACT ABOUT SECTION
+========================================= */
+
+.about-section {
+  padding-top: 55px;
+  padding-bottom: 60px;
+}
+
+.about-header {
+  margin-bottom: 24px;
+}
+
+.about-header h2 {
+  font-size: clamp(30px, 3.2vw, 42px);
+}
+
+.about-profile {
+  gap: 32px;
+}
+
+.about-photo-card {
+  max-width: 310px;
+}
+
+.about-content > h3 {
+  font-size: clamp(22px, 2.3vw, 28px);
+  margin-bottom: 11px;
+}
+
+.about-content > p {
+  font-size: 12px;
+  line-height: 1.65;
+  margin-bottom: 9px;
+}
+
+.about-info-grid {
+  margin-top: 15px;
+  gap: 8px;
+}
+
+.about-info-card {
+  padding: 11px;
+}
+
+.about-info-icon {
+  width: 35px;
+  height: 35px;
+  min-width: 35px;
+}
+
+.about-link {
+  margin-top: 14px;
+}
+
+/* MOBILE */
+@media (max-width: 650px) {
+  .about-section {
+    padding: 45px 5% 50px;
+  }
+
+  .about-header {
+    margin-bottom: 20px;
+  }
+
+  .about-profile {
+    gap: 20px;
+  }
+
+  .about-photo-card {
+    max-width: 270px;
   }
 }

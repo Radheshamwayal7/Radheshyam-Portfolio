@@ -1,9 +1,7 @@
 
 import {
   GraduationCap,
-  Code2,
-  Database,
-  BriefcaseBusiness,
+  BookOpen,
   ArrowUpRight,
 } from "lucide-react";
 
@@ -14,121 +12,118 @@ function About() {
     <section className="about-section" id="about">
       <div className="about-container">
 
-        {/* SECTION HEADER */}
         <div className="about-header">
           <span className="section-tag">ABOUT ME</span>
 
           <h2>
-            Building my path as a{" "}
-            <span>Java Full Stack Developer.</span>
+            A little about <span>who I am.</span>
           </h2>
 
           <p>
-            I'm Radheshyam Wayal, an aspiring Java Full Stack Developer
-            focused on building practical projects, solving problems, and
-            continuously improving my development skills.
+            Not just the technologies I use, but the journey,
+            learning and experiences behind the work I build.
           </p>
         </div>
 
-        {/* MAIN CONTENT */}
-        <div className="about-grid">
+        <div className="about-profile">
 
-          {/* LEFT */}
-          <div className="about-story">
+          {/* PROFILE PHOTO */}
+          <div className="about-photo-card">
+            <img
+              src="/radhe-profile1.jpg"
+              alt="Radheshyam Wayal"
+              className="about-photo"
+              loading="lazy"
+            />
 
-            <div className="story-card">
-              <div className="story-icon">
-                <Code2 size={21} />
-              </div>
-
-              <div>
-                <h3>My Development Journey</h3>
-
-                <p>
-                  I have built a foundation in Java, Object-Oriented
-                  Programming, HTML, CSS, JavaScript, SQL and MySQL.
-                  I'm currently expanding my skills through Java Full
-                  Stack Development, working with Spring Boot and
-                  learning React.js.
-                </p>
-              </div>
+            <div className="about-photo-caption">
+              <span className="about-photo-name">
+                Radheshyam Wayal
+              </span>
+              <span className="about-photo-role">
+                BCA Student · Aspiring Java Developer
+              </span>
             </div>
+          </div>
 
-            <div className="story-card">
-              <div className="story-icon">
-                <BriefcaseBusiness size={21} />
+          {/* PERSONAL INTRODUCTION */}
+          <div className="about-content">
+
+            <span className="about-greeting">
+              A bit about my journey
+            </span>
+
+            <h3>
+              Learning, building and growing
+              <span> one project at a time.</span>
+            </h3>
+
+            <p>
+              I'm a final-year BCA student at Samarth College
+              of Computer Science, Belhe, affiliated with
+              Savitribai Phule Pune University. I enjoy learning
+              how software works and turning what I learn into
+              practical applications.
+            </p>
+
+            <p>
+              I learn best by building. My projects have ranged
+              from a business website and a weather application
+              to a team-based hospital management system.
+              Each experience has helped me understand the
+              development process, work through challenges
+              and become more confident with practical coding.
+            </p>
+
+            <p>
+              Alongside college, I'm pursuing a Java Full Stack
+              Development program at Cyber Success. My focus
+              is on strengthening my fundamentals, improving
+              through hands-on work and preparing for the next
+              step in my software development career.
+            </p>
+
+            {/* EDUCATION AND TRAINING */}
+            <div className="about-info-grid">
+
+              <div className="about-info-card">
+                <div className="about-info-icon">
+                  <GraduationCap size={21} />
+                </div>
+
+                <div>
+                  <span>EDUCATION</span>
+                  <h4>Bachelor of Computer Applications</h4>
+                  <p>
+                    Samarth College of Computer Science, Belhe
+                  </p>
+                  <small>
+                    Third Year · 2024–2027 · SPPU
+                  </small>
+                </div>
               </div>
 
-              <div>
-                <h3>Learning Through Projects</h3>
+              <div className="about-info-card">
+                <div className="about-info-icon">
+                  <BookOpen size={21} />
+                </div>
 
-                <p>
-                  My projects include Mauli Events & Decorations,
-                  SkyCast Weather Forecast App, and AI Smart Hospital
-                  Management System. These projects help me apply
-                  technical concepts, develop practical solutions,
-                  and improve my development skills.
-                </p>
+                <div>
+                  <span>TRAINING</span>
+                  <h4>Java Full Stack Development</h4>
+                  <p>Cyber Success</p>
+                  <small>
+                    6+ month industry-oriented program
+                  </small>
+                </div>
               </div>
+
             </div>
 
             <a href="#projects" className="about-link">
-              Explore my projects
+              Take a look at my work
               <ArrowUpRight size={17} />
             </a>
-
-          </div>
-
-          {/* RIGHT */}
-          <div className="about-highlights">
-
-            {/* EDUCATION */}
-            <div className="highlight-card">
-              <div className="highlight-icon">
-                <GraduationCap size={22} />
-              </div>
-
-              <div>
-                <span>EDUCATION</span>
-                <h3>Bachelor of Computer Applications</h3>
-                <p>
-                  Samarth College of Computer Science, Belhe
-                </p>
-                <small>
-                  Affiliated to Savitribai Phule Pune University
-                </small>
-              </div>
-            </div>
-
-            {/* CURRENT FOCUS */}
-            <div className="highlight-card">
-              <div className="highlight-icon">
-                <Code2 size={22} />
-              </div>
-
-              <div>
-                <span>CURRENT FOCUS</span>
-                <h3>Java Full Stack Development</h3>
-                <p>
-                  Java • Spring Boot • React.js (Learning) • REST APIs
-                </p>
-              </div>
-            </div>
-
-            {/* DATABASE */}
-            <div className="highlight-card">
-              <div className="highlight-icon">
-                <Database size={22} />
-              </div>
-
-              <div>
-                <span>DATABASE</span>
-                <h3>MySQL & SQL</h3>
-                <p>
-                  Database fundamentals • JDBC • SQL queries
-                </p>
-              </div>
-            </div>
 
           </div>
         </div>
