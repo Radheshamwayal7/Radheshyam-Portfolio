@@ -1,3 +1,4 @@
+
 import {
   SiReact,
   SiMysql,
@@ -12,10 +13,7 @@ import "../styles/Hero.css";
 function Hero() {
   const imageWrapperRef = useRef(null);
 
-  /* =========================================
-     INTERACTIVE IMAGE
-  ========================================= */
-
+  /* INTERACTIVE IMAGE */
   const handleMouseMove = (e) => {
     const element = imageWrapperRef.current;
 
@@ -48,10 +46,7 @@ function Hero() {
   return (
     <section className="hero" id="home">
 
-      {/* =========================================
-          LEFT SIDE
-      ========================================= */}
-
+      {/* LEFT SIDE */}
       <div className="hero-content">
 
         <div className="availability">
@@ -70,18 +65,16 @@ function Hero() {
         </h1>
 
         <p className="hero-description">
-          I build modern, responsive and user-friendly web applications
-          using Java, Spring Boot, React and MySQL.
+          I develop practical web applications using Java,
+          Spring Boot, MySQL and frontend technologies.
+          Currently learning React.js and improving my
+          full-stack development skills through real-world projects.
         </p>
 
         {/* BUTTONS */}
-
         <div className="hero-buttons">
 
-          <a
-            href="#projects"
-            className="primary-btn"
-          >
+          <a href="#projects" className="primary-btn">
             View My Work
             <ArrowUpRight size={18} />
           </a>
@@ -97,16 +90,12 @@ function Hero() {
 
         </div>
 
-        {/* =========================================
-            SOCIAL LINKS
-        ========================================= */}
-
+        {/* SOCIAL LINKS */}
         <div className="social-links">
 
           {/* GitHub */}
-
           <a
-            href="https://github.com/"
+            href="https://github.com/Radheshamwayal7"
             target="_blank"
             rel="noreferrer"
             aria-label="GitHub"
@@ -120,10 +109,8 @@ function Hero() {
           </a>
 
           {/* LinkedIn */}
-
           <a
-            href="https://www.linkedin.com/"
-            target="_blank"
+href="https://www.linkedin.com/in/radheshyam-wayal-203ab3416/"            target="_blank"
             rel="noreferrer"
             aria-label="LinkedIn"
           >
@@ -136,20 +123,12 @@ function Hero() {
           </a>
 
         </div>
-
       </div>
 
-      {/* =========================================
-          RIGHT SIDE VISUAL
-      ========================================= */}
-
+      {/* RIGHT SIDE VISUAL */}
       <div className="hero-visual">
 
-        {/* Orange Glow */}
-
         <div className="hero-image-glow"></div>
-
-        {/* Developer Image */}
 
         <div
           className="developer-image-wrapper"
@@ -164,44 +143,25 @@ function Hero() {
           />
         </div>
 
-        {/* =========================================
-            JAVA
-        ========================================= */}
-
+        {/* TECHNOLOGY CARDS */}
         <div className="tech-card java-card">
           <FaJava />
           <small>Java</small>
         </div>
-
-        {/* =========================================
-            REACT
-        ========================================= */}
 
         <div className="tech-card react-card">
           <SiReact />
           <small>React</small>
         </div>
 
-        {/* =========================================
-            CODE
-        ========================================= */}
-
         <div className="tech-card code-card-new">
           <FaCode />
         </div>
-
-        {/* =========================================
-            MYSQL
-        ========================================= */}
 
         <div className="tech-card mysql-card">
           <SiMysql />
           <small>MySQL</small>
         </div>
-
-        {/* =========================================
-            SPRING BOOT
-        ========================================= */}
 
         <div className="tech-card spring-card">
           <SiSpringboot />
@@ -209,7 +169,6 @@ function Hero() {
         </div>
 
       </div>
-
     </section>
   );
 }
