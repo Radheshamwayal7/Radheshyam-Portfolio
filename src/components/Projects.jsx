@@ -9,7 +9,7 @@ const projects = [
     number: "01",
     title: "Mauli Events & Decorations",
     category: "Business Website",
-    image: "/projects/logo.jpeg",
+    image: `${import.meta.env.BASE_URL}projects/logo.jpeg`,
     description:
       "A responsive business website showcasing wedding, birthday and engagement decoration services, with an interactive gallery and WhatsApp booking enquiries.",
     technologies: ["HTML5", "CSS3", "JavaScript"],
@@ -22,7 +22,7 @@ const projects = [
     number: "02",
     title: "SkyCast",
     category: "Weather Forecast Application",
-    image: "/projects/FAVICON-SKYCAST.png",
+    image: `${import.meta.env.BASE_URL}projects/FAVICON-SKYCAST.png`,
     description:
       "A weather application providing real-time weather information using city search, geolocation and the OpenWeather API.",
     technologies: ["HTML5", "CSS3", "JavaScript", "OpenWeather API"],
@@ -35,7 +35,7 @@ const projects = [
     number: "03",
     title: "AI Smart Hospital Management System",
     category: "Full Stack Application",
-    image: "/projects/hospital-favicon.png",
+    image: `${import.meta.env.BASE_URL}projects/hospital-favicon.png`,
     description:
       "A team-based hospital management system with Admin, Doctor and Patient panels, appointment management, medical records and an AI Health Assistant.",
     technologies: ["Java", "Spring Boot", "React.js", "MySQL", "Ollama"],

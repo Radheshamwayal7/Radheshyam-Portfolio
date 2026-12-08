@@ -30,7 +30,7 @@ function About() {
           {/* PROFILE PHOTO */}
           <div className="about-photo-card">
             <img
-              src="/radhe-profile1.jpg"
+              src={`${import.meta.env.BASE_URL}radhe-profile1.jpg`}
               alt="Radheshyam Wayal"
               className="about-photo"
               loading="lazy"

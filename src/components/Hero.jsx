@@ -76,7 +76,7 @@ function Hero() {
         {/* PROFILE IMAGE */}
         <div className="developer-image-wrapper">
           <img
-            src="/radhe-profile.jpg"
+            src={`${import.meta.env.BASE_URL}radhe-profile.jpg`}
             alt="Portrait of Radheshyam Wayal"
             className="developer-character"
           />
