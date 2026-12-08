@@ -1,3 +1,4 @@
+
 import {
   GraduationCap,
   Code2,
@@ -13,10 +14,7 @@ function About() {
     <section className="about-section" id="about">
       <div className="about-container">
 
-        {/* =========================
-            SECTION HEADER
-        ========================= */}
-
+        {/* SECTION HEADER */}
         <div className="about-header">
           <span className="section-tag">ABOUT ME</span>
 
@@ -32,11 +30,7 @@ function About() {
           </p>
         </div>
 
-
-        {/* =========================
-            MAIN CONTENT
-        ========================= */}
-
+        {/* MAIN CONTENT */}
         <div className="about-grid">
 
           {/* LEFT */}
@@ -51,15 +45,14 @@ function About() {
                 <h3>My Development Journey</h3>
 
                 <p>
-                  I have built a foundation in HTML, CSS, JavaScript,
-                  Java, Object-Oriented Programming, SQL and MySQL.
+                  I have built a foundation in Java, Object-Oriented
+                  Programming, HTML, CSS, JavaScript, SQL and MySQL.
                   I'm currently expanding my skills through Java Full
-                  Stack Development while learning React.js and
-                  Spring Boot.
+                  Stack Development, working with Spring Boot and
+                  learning React.js.
                 </p>
               </div>
             </div>
-
 
             <div className="story-card">
               <div className="story-icon">
@@ -70,14 +63,14 @@ function About() {
                 <h3>Learning Through Projects</h3>
 
                 <p>
-                  My projects include a Myntra Clone Store, SkyCast
-                  Weather Forecast App, and a Smart Hospital Management
-                  System. These projects help me apply what I learn
-                  while improving my development skills.
+                  My projects include Mauli Events & Decorations,
+                  SkyCast Weather Forecast App, and AI Smart Hospital
+                  Management System. These projects help me apply
+                  technical concepts, develop practical solutions,
+                  and improve my development skills.
                 </p>
               </div>
             </div>
-
 
             <a href="#projects" className="about-link">
               Explore my projects
@@ -85,7 +78,6 @@ function About() {
             </a>
 
           </div>
-
 
           {/* RIGHT */}
           <div className="about-highlights">
@@ -108,7 +100,6 @@ function About() {
               </div>
             </div>
 
-
             {/* CURRENT FOCUS */}
             <div className="highlight-card">
               <div className="highlight-icon">
@@ -119,11 +110,10 @@ function About() {
                 <span>CURRENT FOCUS</span>
                 <h3>Java Full Stack Development</h3>
                 <p>
-                  Java • Spring Boot • React.js • REST APIs
+                  Java • Spring Boot • React.js (Learning) • REST APIs
                 </p>
               </div>
             </div>
-
 
             {/* DATABASE */}
             <div className="highlight-card">
@@ -133,15 +123,14 @@ function About() {
 
               <div>
                 <span>DATABASE</span>
-                <h3>MySQL & PostgreSQL</h3>
+                <h3>MySQL & SQL</h3>
                 <p>
-                  SQL • Database fundamentals • JDBC
+                  Database fundamentals • JDBC • SQL queries
                 </p>
               </div>
             </div>
 
           </div>
-
         </div>
 
       </div>
