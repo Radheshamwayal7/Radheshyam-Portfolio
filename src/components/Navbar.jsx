@@ -20,16 +20,16 @@ function Navbar() {
         <a href="#projects" onClick={closeMenu}>Projects</a>
         <a href="#contact" onClick={closeMenu}>Contact</a>
       </nav>
-
-      <a
-        href="/resume.pdf"
-        className="resume-btn"
-        download
-        onClick={closeMenu}
-      >
-        <Download size={16} />
-        Resume
-      </a>
+<a
+  href="https://drive.google.com/file/d/1fbSmpQymhQc9jFoKTSFZws82DkoYd89i/view?usp=drive_link"
+  className="resume-btn"
+  target="_blank"
+  rel="noopener noreferrer"
+  onClick={closeMenu}
+>
+  <Download size={16} />
+  Resume
+</a>
 
       <button
         className="menu-btn"
