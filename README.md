@@ -1,114 +1,49 @@
 <div align="center">
-  <img src="public/rw-favicon.svg" alt="RW Logo" width="76" />
-
-  # Radheshyam Wayal
-
-  **Aspiring Java Full Stack Developer | Final-Year BCA Student**
-
-  I enjoy building practical web applications and improving my skills through hands-on projects.
-
+  <img src="public/rw-favicon.svg" alt="RW Logo" width="68" />
+  <h1>Radheshyam's Portfolio</h1>
+  <p>A personal portfolio website to showcase my development skills, projects, and work.</p>
   <p>
-    <a href="https://radheshyamwayal7.github.io/Radheshyam-Portfolio/">
-      <img src="https://img.shields.io/badge/🌐_Visit_Portfolio-FF8A35?style=for-the-badge" alt="Visit Portfolio" />
-    </a>
-    <a href="https://github.com/Radheshamwayal7">
-      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-    </a>
-    <a href="https://www.linkedin.com/in/radheshyam-wayal-203ab3416/">
-      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-    </a>
-    <a href="mailto:shamwayal7@gmail.com">
-      <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-    </a>
+    <img src="https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=20232A" alt="React" />
+    <img src="https://img.shields.io/badge/Vite-8-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
+    <img src="https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=for-the-badge&logo=javascript&logoColor=222222" alt="JavaScript" />
+    <img src="https://img.shields.io/badge/CSS3-Styling-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
   </p>
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## Overview
 
-I'm a **Bachelor of Computer Applications (BCA)** student at **Samarth College of Computer Science, Belhe**, affiliated with **Savitribai Phule Pune University (SPPU)** (2024–2027). I have a foundation in Java, OOP, JDBC, REST APIs, and MySQL, and I'm currently learning Spring Boot and React.js.
+This is my personal developer portfolio, designed to present my technical skills and selected projects in a clean, modern, and responsive interface. It gives visitors a quick introduction to my work, the technologies I use, and the applications I have built while developing my software engineering skills.
 
-Alongside my degree, I'm pursuing a **Java Full Stack Development program at Cyber Success**. I enjoy learning by building projects, solving development problems, and turning ideas into working applications.
+## Key Features
 
-## 🛠️ Tech Stack
+- **Responsive design** — adapts to desktop, tablet, and mobile screens.
+- **Introduction section** — presents my profile and development focus.
+- **About section** — provides a brief overview of my background and journey.
+- **Skills section** — organizes my programming languages, frameworks, database knowledge, and tools.
+- **Projects showcase** — highlights selected applications with descriptions, technology details, live demos, and source-code buttons.
+- **Resume access** — provides a way to view my resume.
+- **Contact section** — includes a message form and social contact options.
+- **Smooth interface details** — includes animations, interactive elements, and mobile navigation.
+- **Automatic deployment** — uses GitHub Actions to build and publish updates to GitHub Pages.
+
+## Technologies Used
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,js,html,css,react,spring,mysql,git,github,vscode" alt="Java, JavaScript, HTML, CSS, React, Spring, MySQL, Git, GitHub and VS Code" />
+  <img src="https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react&logoColor=20232A" alt="React" />
+  <img src="https://img.shields.io/badge/Vite-8-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
+  <img src="https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=flat-square&logo=javascript&logoColor=222222" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/HTML5-Markup-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-Styles-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/Framer_Motion-Animations-0055FF?style=flat-square&logo=framer&logoColor=white" alt="Framer Motion" />
+  <img src="https://img.shields.io/badge/Lucide_React-Icons-F56565?style=flat-square" alt="Lucide React" />
+  <img src="https://img.shields.io/badge/React_Icons-Icons-E91E63?style=flat-square" alt="React Icons" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-Automation-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
 </p>
-
-**Also working with:** JDBC · REST APIs · SQL · OOP · Maven · Framer Motion · Lucide React
-
-> React.js and Spring Boot are currently in my learning journey.
-
-## 🚀 Featured Projects
-
-<table>
-  <tr>
-    <td width="90" align="center">
-      <img src="public/projects/logo.jpeg" alt="Mauli Events logo" width="68" />
-    </td>
-    <td>
-      **[Mauli Events & Decorations](https://radheshyamwayal7.github.io/Mauli_Event-Decorations_web/)**  
-      Responsive business website for event decoration services, featuring a photo gallery and WhatsApp enquiries.  
-      <sub>HTML · CSS · JavaScript</sub><br />
-      <a href="https://github.com/Radheshamwayal7/Mauli_Event-Decorations_web">Source Code</a> · <a href="https://radheshyamwayal7.github.io/Mauli_Event-Decorations_web/">Live Demo</a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <img src="public/projects/FAVICON-SKYCAST.png" alt="SkyCast logo" width="68" />
-    </td>
-    <td>
-      **[SkyCast — Weather Forecast](https://skycast-weather-forecast-project.vercel.app/)**  
-      Weather application with city search, geolocation, and real-time data from the OpenWeather API.  
-      <sub>HTML · CSS · JavaScript · OpenWeather API</sub><br />
-      <a href="https://github.com/Radheshamwayal7/SKYCAST-Weather_Forecast-Project">Source Code</a> · <a href="https://skycast-weather-forecast-project.vercel.app/">Live Demo</a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <img src="public/projects/hospital-favicon.png" alt="AI Smart Hospital logo" width="68" />
-    </td>
-    <td>
-      **[AI Smart Hospital Management System](https://ai-powered-smart-hospital-managemen.vercel.app/)**  
-      Team-based full-stack application with Admin, Doctor, and Patient workflows, appointments, medical records, and an AI Health Assistant.  
-      <sub>Java · Spring Boot · React.js · MySQL · Ollama</sub><br />
-      <a href="https://github.com/AI-Hospital-Team/Ai-Powered_Smart_Hospital_Management_System">Source Code</a> · <a href="https://ai-powered-smart-hospital-managemen.vercel.app/">Live Demo</a>
-    </td>
-  </tr>
-</table>
-
-## 🎓 Education & Training
-
-- **BCA (2024–2027)** — Samarth College of Computer Science, Belhe · SPPU
-- **Java Full Stack Development** — Cyber Success
-
-## 💻 Run Locally
-
-```bash
-git clone https://github.com/Radheshamwayal7/Radheshyam-Portfolio.git
-cd Radheshyam-Portfolio
-npm install
-npm run dev
-```
-
-To create a production build:
-
-```bash
-npm run build
-```
-
-## 📬 Connect With Me
-
-- **Email:** [shamwayal7@gmail.com](mailto:shamwayal7@gmail.com)
-- **LinkedIn:** [Radheshyam Wayal](https://www.linkedin.com/in/radheshyam-wayal-203ab3416/)
-- **GitHub:** [@Radheshamwayal7](https://github.com/Radheshamwayal7)
-- **Instagram:** [@___sham.68](https://www.instagram.com/___sham.68/)
-- **WhatsApp:** [Send a message](https://wa.me/918806735406)
 
 ---
 
 <div align="center">
-  <sub>Designed and developed by <a href="https://github.com/Radheshamwayal7">Radheshyam Wayal</a> · Pune, Maharashtra, India</sub>
+  <sub>Designed and developed by Radheshyam Wayal.</sub>
 </div>
