@@ -131,7 +131,7 @@ Email: ${email}
             {/* LOCATION */}
             <div className="contact-location">
               <MapPin size={16} />
-              <span>Pune, India</span>
+              <span>Pune, Maharashtra , India</span>
             </div>
 
           </div>
