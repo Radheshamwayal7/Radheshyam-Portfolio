@@ -1,3 +1,4 @@
+
 import { Menu, X, Download } from "lucide-react";
 import { useState } from "react";
 
@@ -8,7 +9,7 @@ function Navbar() {
 
   return (
     <header className="navbar">
-      <a href="#home" className="logo">
+      <a href="#home" className="logo" onClick={closeMenu}>
         Radheshyam<span>.</span>
       </a>
 
@@ -17,11 +18,15 @@ function Navbar() {
         <a href="#about" onClick={closeMenu}>About</a>
         <a href="#skills" onClick={closeMenu}>Skills</a>
         <a href="#projects" onClick={closeMenu}>Projects</a>
-        <a href="#experience" onClick={closeMenu}>Experience</a>
         <a href="#contact" onClick={closeMenu}>Contact</a>
       </nav>
 
-      <a href="/resume.pdf" className="resume-btn" download>
+      <a
+        href="/resume.pdf"
+        className="resume-btn"
+        download
+        onClick={closeMenu}
+      >
         <Download size={16} />
         Resume
       </a>
@@ -29,7 +34,8 @@ function Navbar() {
       <button
         className="menu-btn"
         onClick={() => setMenuOpen(!menuOpen)}
-        aria-label="Toggle menu"
+        aria-label={menuOpen ? "Close menu" : "Open menu"}
+        aria-expanded={menuOpen}
       >
         {menuOpen ? <X size={24} /> : <Menu size={24} />}
       </button>
