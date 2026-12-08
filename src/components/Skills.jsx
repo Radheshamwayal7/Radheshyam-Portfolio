@@ -12,33 +12,39 @@ import "./Skills.css";
 const skillCategories = [
   {
     title: "Programming",
-    description: "Languages and programming fundamentals",
+    description: "Programming languages",
     icon: Code2,
-    skills: ["Java", "JavaScript", "OOP", "Exception Handling"],
+    skills: ["Java", "JavaScript"],
   },
   {
     title: "Frontend Development",
-    description: "Building responsive user interfaces",
+    description: "Building user interfaces",
     icon: Monitor,
-    skills: ["HTML5", "CSS3", "JavaScript", "React.js (Learning)"],
+    skills: ["HTML5", "CSS3", "React.js (Learning)"],
   },
   {
     title: "Backend Development",
     description: "Server-side development and APIs",
     icon: Server,
-    skills: ["Java", "Spring Boot", "JDBC", "RESTful APIs"],
+    skills: ["Spring Boot (Learning)", "JDBC", "REST APIs"],
   },
   {
     title: "Database",
-    description: "Database management and queries",
+    description: "Working with relational databases",
     icon: Database,
     skills: ["MySQL", "SQL"],
+  },
+  {
+    title: "Core Concepts",
+    description: "Java and programming fundamentals",
+    icon: Code2,
+    skills: ["OOP", "Exception Handling", "Collections Framework"],
   },
   {
     title: "Tools & Technologies",
     description: "Tools used in development",
     icon: Wrench,
-    skills: ["Git", "GitHub", "VS Code", "Maven", "Collections Framework"],
+    skills: ["Git", "GitHub", "VS Code", "Maven"],
   },
 ];
 
@@ -51,12 +57,12 @@ function Skills() {
           <span className="section-tag">MY SKILLS</span>
 
           <h2>
-            Technologies I <span>Work With.</span>
+            Skills & <span>Technologies.</span>
           </h2>
 
           <p>
-            My technical skills and tools that I use while
-            learning and building software projects.
+            The technologies I work with and the skills
+            I'm continuously developing through practice.
           </p>
         </div>
 
@@ -72,11 +78,11 @@ function Skills() {
               >
                 <div className="skill-card-header">
                   <div className="skill-icon">
-                    <Icon size={22} />
+                    <Icon size={20} />
                   </div>
 
                   <span className="skill-number">
-                    0{index + 1}
+                    {String(index + 1).padStart(2, "0")}
                   </span>
                 </div>
 
