@@ -8,6 +8,17 @@
   A modern, responsive personal portfolio built to showcase my technical skills, selected projects, and development journey.
 </div>
 
+<div align="center">
+  <img src="public/rw-favicon.svg" alt="RW Logo" width="85" />
+
+  <h1>Radheshyam Wayal — Developer Portfolio</h1>
+
+  <p>A modern, responsive personal portfolio showcasing my skills, projects and development journey.</p>
+
+  <a href="https://radheshyamwayal7.github.io/Radheshyam-Portfolio/">
+    <img src="https://img.shields.io/badge/%F0%9F%9A%80_Live_Portfolio-Visit_Website-f07832?style=for-the-badge" alt="Live Portfolio" />
+  </a>
+</div>
 ---
 
 ## About the Project
