@@ -9,7 +9,7 @@
 </div>
 
 <div align="center">
-  <a href="https://radheshyamwayal7.github.io/Radheshyam-Portfolio/">
+  <a href="https://radheshamwayal7.github.io/Radheshyam-Portfolio/">
     <img src="https://img.shields.io/badge/%F0%9F%9A%80_Live_Portfolio-Visit_Website-f07832?style=for-the-badge" alt="Live Portfolio" />
   </a>
 </div>
