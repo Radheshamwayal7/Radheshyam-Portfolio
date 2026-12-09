@@ -12,7 +12,7 @@ import "../styles/Hero.css";
 import "./Hero.css";
 
 const RESUME_LINK =
-  "https://drive.google.com/file/d/1fbSmpQymhQc9jFoKTSFZws82DkoYd89i/view?usp=drive_link";
+  "https://drive.google.com/file/d/1TWo0lc4Z39Nj28PWADox10wJ1JFnHsEN/view?usp=sharing";
 
 function Hero() {
   return (
