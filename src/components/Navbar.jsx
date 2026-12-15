@@ -3,7 +3,7 @@ import { Menu, X, Download } from "lucide-react";
 import { useState } from "react";
 
 const RESUME_LINK =
-  "https://drive.google.com/file/d/1TWo0lc4Z39Nj28PWADox10wJ1JFnHsEN/view?usp=sharing";
+  "https://drive.google.com/file/d/1RO1oQXFUwGaf5oArwON3VbHdaScG-TaJ/view?usp=sharing";
 
 function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
