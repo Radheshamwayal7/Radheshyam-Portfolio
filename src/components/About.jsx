@@ -75,14 +75,6 @@ function About() {
               and become more confident with practical coding.
             </p>
 
-            <p>
-              Alongside college, I'm pursuing a Java Full Stack
-              Development program at Cyber Success. My focus
-              is on strengthening my fundamentals, improving
-              through hands-on work and preparing for the next
-              step in my software development career.
-            </p>
-
             {/* EDUCATION AND TRAINING */}
             <div className="about-info-grid">
 
@@ -108,14 +100,7 @@ function About() {
                   <BookOpen size={21} />
                 </div>
 
-                <div>
-                  <span>TRAINING</span>
-                  <h4>Java Full Stack Development</h4>
-                  <p>Cyber Success</p>
-                  <small>
-                    6+ month industry-oriented program
-                  </small>
-                </div>
+                
               </div>
 
             </div>
