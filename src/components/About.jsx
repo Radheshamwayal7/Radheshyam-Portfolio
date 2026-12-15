@@ -96,9 +96,6 @@ function About() {
               </div>
 
               <div className="about-info-card">
-                <div className="about-info-icon">
-                  <BookOpen size={21} />
-                </div>
 
                 
               </div>
