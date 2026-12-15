@@ -1,10 +1,7 @@
-
 import {
   GraduationCap,
-  BookOpen,
   ArrowUpRight,
 } from "lucide-react";
-
 import "./About.css";
 
 function About() {
@@ -77,30 +74,19 @@ function About() {
 
             {/* EDUCATION AND TRAINING */}
             <div className="about-info-grid">
+                  <div className="about-info-card">
+                    <div className="about-info-icon">
+                      <GraduationCap size={21} />
+                    </div>
 
-              <div className="about-info-card">
-                <div className="about-info-icon">
-                  <GraduationCap size={21} />
+                    <div>
+                      <span>EDUCATION</span>
+                      <h4>Bachelor of Computer Applications</h4>
+                      <p>Samarth College of Computer Science, Belhe</p>
+                      <small>Third Year · 2024–2027 · SPPU</small>
+                    </div>
+                  </div>
                 </div>
-
-                <div>
-                  <span>EDUCATION</span>
-                  <h4>Bachelor of Computer Applications</h4>
-                  <p>
-                    Samarth College of Computer Science, Belhe
-                  </p>
-                  <small>
-                    Third Year · 2024–2027 · SPPU
-                  </small>
-                </div>
-              </div>
-
-              <div className="about-info-card">
-
-                
-              </div>
-
-            </div>
 
             <a href="#projects" className="about-link">
               Take a look at my work
