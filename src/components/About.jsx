@@ -2,13 +2,13 @@ import {
   GraduationCap,
   ArrowUpRight,
 } from "lucide-react";
+
 import "./About.css";
 
 function About() {
   return (
     <section className="about-section" id="about">
       <div className="about-container">
-
         <div className="about-header">
           <span className="section-tag">ABOUT ME</span>
 
@@ -17,14 +17,12 @@ function About() {
           </h2>
 
           <p>
-            Not just the technologies I use, but the journey,
-            learning and experiences behind the work I build.
+            My background, interests and the experiences
+            shaping my journey in software development.
           </p>
         </div>
 
         <div className="about-profile">
-
-          {/* PROFILE PHOTO */}
           <div className="about-photo-card">
             <img
               src={`${import.meta.env.BASE_URL}radhe-profile1.jpg`}
@@ -37,65 +35,72 @@ function About() {
               <span className="about-photo-name">
                 Radheshyam Wayal
               </span>
+
               <span className="about-photo-role">
                 BCA Student · Aspiring Java Developer
               </span>
             </div>
           </div>
 
-          {/* PERSONAL INTRODUCTION */}
           <div className="about-content">
-
             <span className="about-greeting">
-              A bit about my journey
+              My journey
             </span>
 
             <h3>
-              Learning, building and growing
-              <span> one project at a time.</span>
+              Turning curiosity into
+              <span> practical projects.</span>
             </h3>
 
             <p>
-              I'm a final-year BCA student at Samarth College
-              of Computer Science, Belhe, affiliated with
-              Savitribai Phule Pune University. I enjoy learning
-              how software works and turning what I learn into
-              practical applications.
+              I'm a Bachelor of Computer Applications (BCA)
+              student at Samarth College of Computer Science,
+              Belhe, affiliated with Savitribai Phule Pune
+              University. I'm interested in software development,
+              particularly Java-based application development
+              and full-stack technologies.
             </p>
 
             <p>
-              I learn best by building. My projects have ranged
+              I believe practical experience is an important
+              part of learning. I've worked on projects ranging
               from a business website and a weather application
-              to a team-based hospital management system.
-              Each experience has helped me understand the
-              development process, work through challenges
-              and become more confident with practical coding.
+              to a collaborative hospital management system.
+              These projects have helped me apply programming
+              concepts, understand application workflows and
+              improve my problem-solving skills.
             </p>
 
-            {/* EDUCATION AND TRAINING */}
             <div className="about-info-grid">
-                  <div className="about-info-card">
-                    <div className="about-info-icon">
-                      <GraduationCap size={21} />
-                    </div>
-
-                    <div>
-                      <span>EDUCATION</span>
-                      <h4>Bachelor of Computer Applications</h4>
-                      <p>Samarth College of Computer Science, Belhe</p>
-                      <small>Third Year · 2024–2027 · SPPU</small>
-                    </div>
-                  </div>
+              <div className="about-info-card">
+                <div className="about-info-icon">
+                  <GraduationCap size={21} />
                 </div>
 
+                <div>
+                  <span>EDUCATION</span>
+
+                  <h4>
+                    Bachelor of Computer Applications
+                  </h4>
+
+                  <p>
+                    Samarth College of Computer Science, Belhe
+                  </p>
+
+                  <small>
+                    Third Year · 2024–2027 · SPPU
+                  </small>
+                </div>
+              </div>
+            </div>
+
             <a href="#projects" className="about-link">
-              Take a look at my work
+              Explore my projects
               <ArrowUpRight size={17} />
             </a>
-
           </div>
         </div>
-
       </div>
     </section>
   );
