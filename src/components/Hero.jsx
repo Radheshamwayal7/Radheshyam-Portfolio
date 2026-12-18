@@ -1,3 +1,4 @@
+
 import {
   SiReact,
   SiMysql,
@@ -6,6 +7,7 @@ import {
 
 import { FaCode, FaJava } from "react-icons/fa";
 import { ArrowUpRight, Download } from "lucide-react";
+import { motion, useReducedMotion } from "framer-motion";
 
 import "../styles/Hero.css";
 import "./Hero.css";
@@ -13,10 +15,43 @@ import "./Hero.css";
 const RESUME_LINK =
   "https://drive.google.com/file/d/1RO1oQXFUwGaf5oArwON3VbHdaScG-TaJ/view?usp=sharing";
 
-function Hero() {
+function Hero({ introComplete = false }) {
+  const shouldReduceMotion = useReducedMotion();
+
+  const contentHidden = {
+    opacity: 0,
+    x: -65,
+    y: 15,
+    scale: 0.98,
+  };
+
+  const visualHidden = {
+    opacity: 0,
+    x: 65,
+    y: 15,
+    scale: 0.96,
+  };
+
+  const visible = {
+    opacity: 1,
+    x: 0,
+    y: 0,
+    scale: 1,
+  };
+
+  const entranceTransition = {
+    duration: shouldReduceMotion ? 0 : 0.85,
+    ease: [0.22, 1, 0.36, 1],
+  };
+
   return (
     <section className="hero" id="home">
-      <div className="hero-content">
+      <motion.div
+        className="hero-content"
+        initial={contentHidden}
+        animate={introComplete ? visible : contentHidden}
+        transition={entranceTransition}
+      >
         <p className="hero-greeting">
           Hello, I'm <span>Radheshyam</span>
         </p>
@@ -56,9 +91,17 @@ function Hero() {
             Resume
           </a>
         </div>
-      </div>
+      </motion.div>
 
-      <div className="hero-visual">
+      <motion.div
+        className="hero-visual"
+        initial={visualHidden}
+        animate={introComplete ? visible : visualHidden}
+        transition={{
+          ...entranceTransition,
+          delay: shouldReduceMotion ? 0 : 0.12,
+        }}
+      >
         <div className="hero-image-glow"></div>
 
         <div className="developer-image-wrapper">
@@ -92,7 +135,7 @@ function Hero() {
           <SiSpringboot />
           <small>Spring Boot</small>
         </div>
-      </div>
+      </motion.div>
     </section>
   );
 }
