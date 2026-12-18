@@ -1,4 +1,3 @@
-
 import {
   SiReact,
   SiMysql,
@@ -12,48 +11,41 @@ import "../styles/Hero.css";
 import "./Hero.css";
 
 const RESUME_LINK =
-"https://drive.google.com/file/d/1RO1oQXFUwGaf5oArwON3VbHdaScG-TaJ/view?usp=sharing"
+  "https://drive.google.com/file/d/1RO1oQXFUwGaf5oArwON3VbHdaScG-TaJ/view?usp=sharing";
+
 function Hero() {
   return (
     <section className="hero" id="home">
-
-      {/* LEFT CONTENT */}
       <div className="hero-content">
-
         <p className="hero-greeting">
           Hello, I'm <span>Radheshyam</span>
         </p>
 
         <h1>
-          Java Full Stack
+          BCA Student &
           <br />
-          <span>Developer</span>
+          <span>Aspiring Java Developer</span>
         </h1>
 
         <p className="hero-description">
-          I'm a student who enjoys building
-          practical web applications. I have a foundation in
-          Java, OOP, JDBC, REST APIs and MySQL. I'm currently
-          learning Spring Boot and React.js while strengthening
-          my development skills through hands-on projects.
+          I enjoy building practical web applications and solving
+          problems through code. I have a foundation in Java,
+          object-oriented programming, JDBC, REST APIs and MySQL.
+          I'm currently developing my skills in Spring Boot and
+          React through hands-on projects.
         </p>
 
-        {/* ACTION BUTTONS */}
         <div className="hero-buttons">
-
-          {/* DESKTOP AND MOBILE */}
           <a href="#projects" className="primary-btn">
             View My Work
             <ArrowUpRight size={18} />
           </a>
 
-          {/* DESKTOP ONLY */}
           <a href="#contact" className="secondary-btn">
             Contact Me
             <ArrowUpRight size={18} />
           </a>
 
-          {/* MOBILE ONLY */}
           <a
             href={RESUME_LINK}
             className="mobile-hero-resume"
@@ -63,16 +55,12 @@ function Hero() {
             <Download size={16} />
             Resume
           </a>
-
         </div>
       </div>
 
-      {/* RIGHT VISUAL */}
       <div className="hero-visual">
-
         <div className="hero-image-glow"></div>
 
-        {/* PROFILE IMAGE */}
         <div className="developer-image-wrapper">
           <img
             src={`${import.meta.env.BASE_URL}radhe-profile.jpg`}
@@ -81,7 +69,6 @@ function Hero() {
           />
         </div>
 
-        {/* TECHNOLOGY CARDS */}
         <div className="tech-card java-card">
           <FaJava />
           <small>Java</small>
@@ -105,7 +92,6 @@ function Hero() {
           <SiSpringboot />
           <small>Spring Boot</small>
         </div>
-
       </div>
     </section>
   );
