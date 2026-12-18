@@ -1,4 +1,3 @@
-
 import { ExternalLink } from "lucide-react";
 import { FaGithub } from "react-icons/fa";
 
@@ -11,7 +10,7 @@ const projects = [
     category: "Business Website",
     image: `${import.meta.env.BASE_URL}projects/logo.jpeg`,
     description:
-      "A responsive business website showcasing wedding, birthday and engagement decoration services, with an interactive gallery and WhatsApp booking enquiries.",
+      "A responsive business website showcasing wedding, birthday and engagement decoration services. Includes a visual gallery and WhatsApp-based enquiry options.",
     technologies: ["HTML5", "CSS3", "JavaScript"],
     github:
       "https://github.com/Radheshamwayal7/Mauli_Event-Decorations_web",
@@ -24,7 +23,7 @@ const projects = [
     category: "Weather Forecast Application",
     image: `${import.meta.env.BASE_URL}projects/FAVICON-SKYCAST.png`,
     description:
-      "A weather application providing real-time weather information using city search, geolocation and the OpenWeather API.",
+      "A weather application that provides current weather information through city search and geolocation, using data from the OpenWeather API.",
     technologies: ["HTML5", "CSS3", "JavaScript", "OpenWeather API"],
     github:
       "https://github.com/Radheshamwayal7/SKYCAST-Weather_Forecast-Project",
@@ -34,11 +33,17 @@ const projects = [
   {
     number: "03",
     title: "AI Smart Hospital Management System",
-    category: "Full Stack Application",
+    category: "Collaborative Full Stack Application",
     image: `${import.meta.env.BASE_URL}projects/hospital-favicon.png`,
     description:
-      "A team-based hospital management system with Admin, Doctor and Patient panels, appointment management, medical records and an AI Health Assistant.",
-    technologies: ["Java", "Spring Boot", "React.js", "MySQL", "Ollama"],
+      "A collaborative hospital management platform with separate Admin, Doctor and Patient workflows. It includes doctor management, appointments, medical records, prescriptions and billing functionality.",
+    technologies: [
+      "Java",
+      "Spring Boot",
+      "React.js",
+      "MySQL",
+      "REST APIs",
+    ],
     github:
       "https://github.com/AI-Hospital-Team/Ai-Powered_Smart_Hospital_Management_System",
     demo:
@@ -50,8 +55,6 @@ function Projects() {
   return (
     <section className="projects-section" id="projects">
       <div className="projects-container">
-
-        {/* SECTION HEADER */}
         <div className="projects-header">
           <span className="section-tag">MY PROJECTS</span>
 
@@ -60,29 +63,24 @@ function Projects() {
           </h2>
 
           <p>
-            A few practical applications I've developed while
-            exploring and improving my skills.
+            Selected projects where I've applied my technical
+            knowledge to build practical applications.
           </p>
         </div>
 
-        {/* PROJECT CARDS */}
         <div className="projects-grid">
           {projects.map((project) => (
             <article className="project-card" key={project.number}>
-
-              {/* PROJECT LOGO */}
               <div className="project-image-wrapper">
                 <img
                   src={project.image}
-                  alt={`${project.title} logo`}
+                  alt={`${project.title} preview`}
                   className="project-image"
                   loading="lazy"
                 />
               </div>
 
-              {/* PROJECT INFORMATION */}
               <div className="project-content">
-
                 <span className="project-category">
                   {project.category}
                 </span>
@@ -93,16 +91,13 @@ function Projects() {
                   {project.description}
                 </p>
 
-                {/* TECHNOLOGIES */}
                 <div className="project-tech">
                   {project.technologies.map((tech) => (
                     <span key={tech}>{tech}</span>
                   ))}
                 </div>
 
-                {/* PROJECT LINKS */}
                 <div className="project-links">
-
                   <a
                     href={project.demo}
                     target="_blank"
@@ -122,13 +117,11 @@ function Projects() {
                     <FaGithub size={16} />
                     GitHub
                   </a>
-
                 </div>
               </div>
             </article>
           ))}
         </div>
-
       </div>
     </section>
   );
