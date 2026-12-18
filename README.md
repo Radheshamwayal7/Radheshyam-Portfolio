@@ -3,9 +3,10 @@
 
   # Radheshyam Wayal — Developer Portfolio
 
-  ### Java Full Stack Developer | Portfolio Website
+  ### BCA Student | Aspiring Java Developer
 
-  A modern, responsive personal portfolio built to showcase my technical skills, selected projects, and development journey.
+  A personal portfolio showcasing my technical skills, projects,
+  education and journey in software development.
 </div>
 
 <div align="center">
@@ -13,34 +14,71 @@
     <img src="https://img.shields.io/badge/%F0%9F%9A%80_Live_Portfolio-Visit_Website-f07832?style=for-the-badge" alt="Live Portfolio" />
   </a>
 </div>
+
 ---
 
-## About the Project
+## About Me
 
-This portfolio is a personal website that brings my development work together in one place. It presents my technical capabilities, highlights applications I have built, and provides visitors with a clear overview of my work through a clean and responsive interface.
+I'm a Bachelor of Computer Applications (BCA) student at
+Samarth College of Computer Science, Belhe, affiliated with
+Savitribai Phule Pune University.
 
-The design focuses on readability, simple navigation, subtle animations, and a consistent visual identity across desktop, tablet, and mobile devices.
+I'm interested in Java-based application development and
+full-stack technologies. My current technical foundation
+includes Java, object-oriented programming, JDBC, REST APIs
+and MySQL. I'm also developing my skills in Spring Boot
+and React through practical projects.
 
-## Key Features
+This portfolio brings together selected projects, technical
+skills and information about my development journey.
 
-- **Responsive Design** — adapts to desktop, laptop, tablet, and mobile screens.
-- **Modern Interface** — dark visual theme, gradient accents, interactive cards, and smooth animations.
-- **Hero Section** — introduces the developer profile with clear navigation to key sections.
-- **About Section** — presents a brief professional introduction and development journey.
-- **Skills Section** — groups technologies by programming, frontend, backend, database, and development tools.
-- **Projects Showcase** — displays project summaries, technologies, and available project actions.
-- **Resume Access** — provides a direct way to view the resume.
-- **Contact Section** — includes a message form and social contact options.
-- **Custom Branding** — includes an RW favicon and consistent portfolio styling.
-- **Automated Deployment** — GitHub Actions builds and publishes the site to GitHub Pages when changes are pushed to the `main` branch.
+## Portfolio Features
+
+- **Responsive Design** — layouts adapted for desktop, tablet
+  and mobile devices.
+- **Introduction** — an overview of my background and interests.
+- **About Section** — education and development journey.
+- **Skills Section** — technical skills organized by category.
+- **Projects Showcase** — project descriptions, technologies,
+  source code and live demonstrations.
+- **Resume Access** — direct access to my resume.
+- **Contact Section** — email and social contact links.
+- **Automated Deployment** — GitHub Actions deployment to
+  GitHub Pages.
 
 ## Featured Projects
 
-| Project | Description | Technologies |
-|---|---|---|
-| **Mauli Events & Decorations** | A responsive business website for wedding, birthday, and engagement decoration services, featuring a photo gallery and enquiry options. | HTML5, CSS3, JavaScript |
-| **SkyCast — Weather Forecast** | A weather application with city search, geolocation, and live weather information from the OpenWeather API. | HTML5, CSS3, JavaScript, OpenWeather API |
-| **AI Smart Hospital Management System** | A team-based hospital management application with Admin, Doctor, and Patient workflows, appointment management, medical records, and an AI Health Assistant. | Java, Spring Boot, React.js, MySQL, Ollama |
+### 1. Mauli Events & Decorations
+
+A responsive business website showcasing decoration services,
+with a photo gallery and WhatsApp enquiry options.
+
+**Technologies:** HTML5, CSS3, JavaScript
+
+- [GitHub Repository](https://github.com/Radheshamwayal7/Mauli_Event-Decorations_web)
+- [Live Demo](https://radheshamwayal7.github.io/Mauli_Event-Decorations_web/)
+
+### 2. SkyCast — Weather Forecast Application
+
+A weather application with city search, geolocation and
+weather information provided through the OpenWeather API.
+
+**Technologies:** HTML5, CSS3, JavaScript, OpenWeather API
+
+- [GitHub Repository](https://github.com/Radheshamwayal7/SKYCAST-Weather_Forecast-Project)
+- [Live Demo](https://skycast-weather-forecast-project.vercel.app/)
+
+### 3. AI Smart Hospital Management System
+
+A collaborative full-stack hospital management platform
+with separate Admin, Doctor and Patient workflows. The system
+includes doctor management, appointment handling, medical
+records, prescriptions and billing functionality.
+
+**Technologies:** Java, Spring Boot, React.js, MySQL, REST APIs
+
+- [GitHub Repository](https://github.com/AI-Hospital-Team/Ai-Powered_Smart_Hospital_Management_System)
+- [Live Demo](https://ai-powered-smart-hospital-managemen.vercel.app/)
 
 ## Technology Stack
 
@@ -52,7 +90,6 @@ The design focuses on readability, simple navigation, subtle animations, and a c
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
   <img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white" alt="Framer Motion" />
   <img src="https://img.shields.io/badge/Lucide_React-F56565?style=for-the-badge&logo=lucide&logoColor=white" alt="Lucide React" />
-  <img src="https://img.shields.io/badge/React_Icons-E91E63?style=for-the-badge&logo=react&logoColor=white" alt="React Icons" />
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
   <img src="https://img.shields.io/badge/GitHub_Pages-222222?style=for-the-badge&logo=githubpages&logoColor=white" alt="GitHub Pages" />
 </div>
@@ -82,21 +119,3 @@ Radheshyam-Portfolio/
 ├── package.json
 ├── vite.config.js
 └── README.md
-```
-
-## Deployment
-
-The portfolio is hosted on **GitHub Pages**. A GitHub Actions workflow handles the deployment process:
-
-1. Installs the project dependencies.
-2. Builds the production version with Vite.
-3. Uploads the generated `dist` folder as a Pages artifact.
-4. Deploys the artifact to GitHub Pages.
-
-Every push to the `main` branch triggers a new deployment automatically.
-
----
-
-<div align="center">
-  <sub>Designed and developed by Radheshyam Wayal.</sub>
-</div>
