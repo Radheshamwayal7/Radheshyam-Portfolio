@@ -1,4 +1,3 @@
-
 import {
   Code2,
   Monitor,
@@ -12,37 +11,37 @@ import "./Skills.css";
 const skillCategories = [
   {
     title: "Programming",
-    description: "Programming languages",
+    description: "Languages used in application development",
     icon: Code2,
     skills: ["Java", "JavaScript"],
   },
   {
     title: "Frontend Development",
-    description: "Building user interfaces",
+    description: "Web structure, styling and user interfaces",
     icon: Monitor,
     skills: ["HTML5", "CSS3", "React.js (Learning)"],
   },
   {
     title: "Backend Development",
-    description: "Server-side development and APIs",
+    description: "Java backend fundamentals and APIs",
     icon: Server,
-    skills: ["Spring Boot (Learning)", "JDBC", "REST APIs"],
+    skills: ["JDBC", "REST APIs", "Spring Boot (Learning)"],
   },
   {
     title: "Database",
-    description: "Working with relational databases",
+    description: "Relational database fundamentals",
     icon: Database,
     skills: ["MySQL", "SQL"],
   },
   {
     title: "Core Concepts",
-    description: "Java and programming fundamentals",
+    description: "Programming and Java fundamentals",
     icon: Code2,
     skills: ["OOP", "Exception Handling", "Collections Framework"],
   },
   {
     title: "Tools & Technologies",
-    description: "Tools used in development",
+    description: "Tools used during development",
     icon: Wrench,
     skills: ["Git", "GitHub", "VS Code", "Maven"],
   },
@@ -52,7 +51,6 @@ function Skills() {
   return (
     <section className="skills-section" id="skills">
       <div className="skills-container">
-
         <div className="skills-header">
           <span className="section-tag">MY SKILLS</span>
 
@@ -61,8 +59,8 @@ function Skills() {
           </h2>
 
           <p>
-            The technologies I work with and the skills
-            I'm continuously developing through practice.
+            My current technical foundation and the tools
+            I use while building and learning through projects.
           </p>
         </div>
 
@@ -101,7 +99,6 @@ function Skills() {
             );
           })}
         </div>
-
       </div>
     </section>
   );
