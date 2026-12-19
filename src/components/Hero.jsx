@@ -1,16 +1,8 @@
 
-import {
-  SiReact,
-  SiMysql,
-  SiSpringboot,
-} from "react-icons/si";
-
-import { FaCode, FaJava } from "react-icons/fa";
 import { ArrowUpRight, Download } from "lucide-react";
 import { motion, useReducedMotion } from "framer-motion";
 
 import "../styles/Hero.css";
-import "./Hero.css";
 
 const RESUME_LINK =
   "https://drive.google.com/file/d/1RO1oQXFUwGaf5oArwON3VbHdaScG-TaJ/view?usp=sharing";
@@ -18,29 +10,23 @@ const RESUME_LINK =
 function Hero({ introComplete = false }) {
   const shouldReduceMotion = useReducedMotion();
 
-  const contentHidden = {
+  const hiddenLeft = {
     opacity: 0,
-    x: -65,
-    y: 15,
-    scale: 0.98,
+    x: -30,
   };
 
-  const visualHidden = {
+  const hiddenRight = {
     opacity: 0,
-    x: 65,
-    y: 15,
-    scale: 0.96,
+    x: 30,
   };
 
   const visible = {
     opacity: 1,
     x: 0,
-    y: 0,
-    scale: 1,
   };
 
-  const entranceTransition = {
-    duration: shouldReduceMotion ? 0 : 0.85,
+  const transition = {
+    duration: shouldReduceMotion ? 0 : 0.7,
     ease: [0.22, 1, 0.36, 1],
   };
 
@@ -48,36 +34,39 @@ function Hero({ introComplete = false }) {
     <section className="hero" id="home">
       <motion.div
         className="hero-content"
-        initial={contentHidden}
-        animate={introComplete ? visible : contentHidden}
-        transition={entranceTransition}
+        initial={hiddenLeft}
+        animate={introComplete ? visible : hiddenLeft}
+        transition={transition}
       >
-        <p className="hero-greeting">
-          Hello, I'm <span>Radheshyam</span>
-        </p>
+        
 
-        <h1>
-          BCA Student &
-          <br />
-          <span>Aspiring Java Developer</span>
+        <p className="hero-greeting">Hello, I'm</p>
+
+        <h1 className="hero-title">
+          Radheshyam
+          <span>Wayal.</span>
         </h1>
 
+        <div className="hero-profession">
+          <span className="hero-profession-line" />
+          Java Developer
+        </div>
+
         <p className="hero-description">
-          I enjoy building practical web applications and solving
-          problems through code. I have a foundation in Java,
-          object-oriented programming, JDBC, REST APIs and MySQL.
-          I'm currently developing my skills in Spring Boot and
-          React through hands-on projects.
+          I enjoy solving problems, exploring how software works,
+          and turning ideas into applications that are practical
+          and useful. I'm always looking for opportunities to
+          learn, build, and improve.
         </p>
 
         <div className="hero-buttons">
           <a href="#projects" className="primary-btn">
-            View My Work
+            View My Projects
             <ArrowUpRight size={18} />
           </a>
 
           <a href="#contact" className="secondary-btn">
-            Contact Me
+            Get In Touch
             <ArrowUpRight size={18} />
           </a>
 
@@ -91,49 +80,26 @@ function Hero({ introComplete = false }) {
             Resume
           </a>
         </div>
+
       </motion.div>
 
       <motion.div
         className="hero-visual"
-        initial={visualHidden}
-        animate={introComplete ? visible : visualHidden}
+        initial={hiddenRight}
+        animate={introComplete ? visible : hiddenRight}
         transition={{
-          ...entranceTransition,
+          ...transition,
           delay: shouldReduceMotion ? 0 : 0.12,
         }}
       >
-        <div className="hero-image-glow"></div>
+        <div className="hero-photo-frame">
+          <div className="hero-photo-accent" />
 
-        <div className="developer-image-wrapper">
           <img
             src={`${import.meta.env.BASE_URL}radhe-profile.jpg`}
-            alt="Portrait of Radheshyam Wayal"
+            alt="Radheshyam Wayal"
             className="developer-character"
           />
-        </div>
-
-        <div className="tech-card java-card">
-          <FaJava />
-          <small>Java</small>
-        </div>
-
-        <div className="tech-card react-card">
-          <SiReact />
-          <small>React</small>
-        </div>
-
-        <div className="tech-card code-card-new">
-          <FaCode />
-        </div>
-
-        <div className="tech-card mysql-card">
-          <SiMysql />
-          <small>MySQL</small>
-        </div>
-
-        <div className="tech-card spring-card">
-          <SiSpringboot />
-          <small>Spring Boot</small>
         </div>
       </motion.div>
     </section>
