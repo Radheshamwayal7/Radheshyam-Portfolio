@@ -47,7 +47,7 @@ function Hero({ introComplete = false }) {
 
         <div className="hero-profession">
           <span className="hero-profession-line" />
-          Java Developer
+          Java Developer | Aspiring Full Stack Developer
         </div>
 
         <p className="hero-description">
