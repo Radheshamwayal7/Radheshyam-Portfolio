@@ -1,8 +1,6 @@
-
 import { ArrowUpRight, Download } from "lucide-react";
 import { motion, useReducedMotion } from "framer-motion";
 
-import "../styles/Hero.css";
 
 const RESUME_LINK =
   "https://drive.google.com/file/d/1RO1oQXFUwGaf5oArwON3VbHdaScG-TaJ/view?usp=sharing";
