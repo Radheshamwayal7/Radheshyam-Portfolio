@@ -1,4 +1,3 @@
-
 import {
   Mail,
   MapPin,
@@ -12,7 +11,6 @@ import {
   FaWhatsapp,
 } from "react-icons/fa";
 
-import "./Contact.css";
 
 const CONTACT_EMAIL = "shamwayal7@gmail.com";
 
@@ -78,7 +76,6 @@ Email: ${email}
 
         {/* SECTION HEADER */}
         <div className="contact-header">
-          <span className="section-tag">GET IN TOUCH</span>
 
           <h2>
             Let's Work <span>Together.</span>
