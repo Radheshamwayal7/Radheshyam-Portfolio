@@ -3,14 +3,12 @@ import {
   ArrowUpRight,
 } from "lucide-react";
 
-import "./About.css";
 
 function About() {
   return (
     <section className="about-section" id="about">
       <div className="about-container">
         <div className="about-header">
-          <span className="section-tag">ABOUT ME</span>
 
           <h2>
             A little about <span>who I am.</span>
