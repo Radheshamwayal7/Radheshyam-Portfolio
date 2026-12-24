@@ -1,7 +1,6 @@
 import { ExternalLink } from "lucide-react";
 import { FaGithub } from "react-icons/fa";
 
-import "./Projects.css";
 
 const projects = [
   {
@@ -56,7 +55,6 @@ function Projects() {
     <section className="projects-section" id="projects">
       <div className="projects-container">
         <div className="projects-header">
-          <span className="section-tag">MY PROJECTS</span>
 
           <h2>
             Things I've <span>Built.</span>
