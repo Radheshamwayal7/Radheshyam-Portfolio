@@ -140,7 +140,7 @@ function WelcomeIntro({ onComplete }) {
                   </motion.p>
                   <motion.h1 variants={item}>Hi, I’m Radheshyam</motion.h1>
                   <motion.p variants={item} className="intro-text">
-                   Java developer | Aspiring FullStack Developer | Software Engineer and BCA student,
+                   Java developer | Aspiring Full Stack Developer | BCA student,
                     learning by building real projects.
                   </motion.p>
 
