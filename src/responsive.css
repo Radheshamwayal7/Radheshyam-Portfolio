@@ -425,3 +425,8 @@
     flex: 1 1 110px;
   }
 }
+@media (max-width: 600px) {
+  .hero .secondary-btn {
+    display: none;
+  }
+}

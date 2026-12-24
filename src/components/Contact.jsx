@@ -25,21 +25,13 @@ const contactLinks = [
     href: "https://www.linkedin.com/in/radheshyam-wayal-203ab3416/",
     icon: FaLinkedinIn,
   },
-  {
-    label: "Instagram",
-    href: "https://www.instagram.com/___sham.68/",
-    icon: FaInstagram,
-  },
+  
   {
     label: "GitHub",
     href: "https://github.com/Radheshamwayal7",
     icon: FaGithub,
   },
-  {
-    label: "WhatsApp",
-    href: "https://wa.me/918806735406",
-    icon: FaWhatsapp,
-  },
+  
 ];
 
 function Contact() {
