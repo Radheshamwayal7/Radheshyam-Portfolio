@@ -430,3 +430,46 @@
     display: none;
   }
 }
+/* Centre everything on phones */
+@media (max-width: 600px) {
+  section,
+  footer {
+    text-align: center;
+  }
+
+  section h2 + p,
+  section h3 + p,
+  .hero-description,
+  .about-content {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-profession,
+  .hero-buttons,
+  .skill-tags,
+  .project-tech,
+  .project-links,
+  .contact-social-icons,
+  .contact-location,
+  .footer-bottom {
+    justify-content: center;
+  }
+
+  .hero-visual,
+  .about-photo-card {
+    justify-self: center;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .about-info-card {
+    padding-left: 0;
+    border-left: 0;
+  }
+
+  /* Form fields stay left-aligned so they're easy to type in */
+  .contact-form {
+    text-align: left;
+  }
+}
