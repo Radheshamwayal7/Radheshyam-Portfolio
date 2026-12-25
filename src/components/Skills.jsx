@@ -40,9 +40,9 @@ const skillCategories = [
   },
   {
     title: "Tools & Technologies",
-    description: "Tools used during development",
+    description: "Tools Learned during development",
     icon: Wrench,
-    skills: ["Git", "GitHub", "VS Code", "Maven"],
+    skills: ["Git", "GitHub", "VS Code", "Maven" , "Docker" , "Intellij" , "JShell"],
   },
 ];
 
