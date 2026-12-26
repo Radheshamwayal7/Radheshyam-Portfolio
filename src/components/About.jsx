@@ -92,11 +92,6 @@ function About() {
                 </div>
               </div>
             </div>
-
-            <a href="#projects" className="about-link">
-              Explore my projects
-              <ArrowUpRight size={17} />
-            </a>
           </div>
         </div>
       </div>
