@@ -78,3 +78,145 @@ h2 + p { color:var(--muted); margin-top:12px; max-width:52ch; }
   .hero,.about-profile,.project-card,.contact-grid,.skill-card,.contact-form-row { grid-template-columns:1fr; }
   .hero-visual,.about-photo-card { max-width:300px; justify-self:start; }
 }
+
+/* =========================================
+   MOBILE — CENTER ALIGNMENT
+========================================= */
+
+@media (max-width: 600px) {
+
+  /* HERO */
+  .hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 28px;
+    padding: 110px 20px 50px;
+  }
+
+  .hero-content {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .hero-title,
+  .hero-greeting,
+  .hero-profession,
+  .hero-description {
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+    width: 100%;
+  }
+
+  .hero-visual {
+    justify-self: center;
+    margin: 0 auto;
+  }
+
+  /* ABOUT */
+  .about-header,
+  .about-content {
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .about-profile {
+    justify-items: center;
+  }
+
+  .about-photo-card {
+    margin: 0 auto;
+  }
+
+  .about-info-card {
+    border-left: 0;
+    padding: 0;
+    text-align: center;
+  }
+
+  .about-link {
+    justify-content: center;
+  }
+
+  /* SKILLS */
+  .skills-header {
+    text-align: center;
+  }
+
+  .skill-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .skill-tags {
+    justify-content: center;
+  }
+
+  /* PROJECTS */
+  .projects-header {
+    text-align: center;
+  }
+
+  .project-card {
+    justify-items: center;
+    text-align: center;
+    gap: 20px;
+  }
+
+  .project-image-wrapper {
+    width: 100%;
+  }
+
+  .project-content {
+    width: 100%;
+    text-align: center;
+  }
+
+  .project-tech,
+  .project-links {
+    justify-content: center;
+  }
+
+  /* CONTACT */
+  .contact-header,
+  .contact-info,
+  .contact-intro {
+    text-align: center;
+  }
+
+  .contact-info {
+    align-items: center;
+  }
+
+  .contact-social-icons,
+  .contact-location {
+    justify-content: center;
+  }
+
+  /* Keep form labels and inputs left-aligned */
+  .contact-form,
+  .contact-field {
+    text-align: left;
+    align-items: stretch;
+  }
+
+  /* FOOTER */
+  .footer-bottom {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+  }
+}
