@@ -12,7 +12,7 @@ const skillCategories = [
     title: "Programming",
     description: "Languages used in application development",
     icon: Code2,
-    skills: ["Java", "JavaScript"],
+    skills: ["Java", "JavaScript" , "SQL"],
   },
   {
     title: "Frontend Development",
@@ -24,25 +24,25 @@ const skillCategories = [
     title: "Backend Development",
     description: "Java backend fundamentals and APIs",
     icon: Server,
-    skills: ["JDBC", "REST APIs", "Spring Boot (Learning)"],
+    skills: ["Spring Boot "," Spring MVC", "Spring Data JPA", "Hibernate", "REST APIs"],
   },
   {
     title: "Database",
     description: "Relational database fundamentals",
     icon: Database,
-    skills: ["MySQL", "SQL"],
+    skills: ["MySQL"],
   },
   {
     title: "Core Concepts",
     description: "Programming and Java fundamentals",
     icon: Code2,
-    skills: ["OOP", "Exception Handling", "Collections Framework"],
+    skills: ["OOP", "Exception Handling", "Collections Framework", "JDBC"],
   },
   {
     title: "Tools & Technologies",
     description: "Tools Learned during development",
     icon: Wrench,
-    skills: ["Git", "GitHub", "VS Code", "Maven" , "Docker" , "Intellij" , "JShell"],
+    skills: ["Git", "GitHub", "VS Code", "Maven" , "Docker" , "Intellij IDEA"],
   },
 ];
 
